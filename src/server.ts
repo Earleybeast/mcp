@@ -55,7 +55,7 @@ const MOCK_ACCOUNTS: Account[] = [
 
 const server = new Server(
   {
-    name: "hearth",
+    name: "alderfi",
     version: "0.0.1",
   },
   {
@@ -108,10 +108,10 @@ async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
   // Intentionally no stdout log — MCP stdio transport reserves stdout for protocol frames.
-  console.error("[hearth] stdio server ready");
+  console.error("[alderfi] stdio server ready");
 }
 
 main().catch((err) => {
-  console.error("[hearth] fatal:", err);
+  console.error("[alderfi] fatal:", err);
   process.exit(1);
 });

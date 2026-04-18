@@ -1,8 +1,8 @@
-# Hearth
+# Alderfi
 
 > **Status:** Pre-alpha. Vision, architecture, and a minimal MCP scaffold are published here. Active development begins after Help Tech's May 1, 2026 go/no-go decision. First real commits (if approved) land the week of May 4.
 
-**Hearth is the first AI-native, open-source personal finance platform.** When OpenAI acquired Hiro Finance in April 2026, thousands of privacy-conscious users lost their "AI CFO" with four weeks of notice. This project is the open, self-hosted answer: a conversational financial assistant where AI is the core interface — not an afterthought — built on the [Model Context Protocol](https://modelcontextprotocol.io) so it works with Claude, Cursor, your own agents, or our web UI as equal clients.
+**Alderfi is the first AI-native, open-source personal finance platform.** When OpenAI acquired Hiro Finance in April 2026, thousands of privacy-conscious users lost their "AI CFO" with four weeks of notice. This project is the open, self-hosted answer: a conversational financial assistant where AI is the core interface — not an afterthought — built on the [Model Context Protocol](https://modelcontextprotocol.io) so it works with Claude, Cursor, your own agents, or our web UI as equal clients.
 
 ## Philosophy
 
